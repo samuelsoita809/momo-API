@@ -239,7 +239,7 @@ const MomoDashboard: React.FC = () => {
       {/* Market Readiness Stats */}
       <Box sx={{ mt: 6 }}>
         <Grid container spacing={3}>
-          <Grid item xs={12} sm={4}>
+          <Grid xs={12} sm={4}>
             <Card sx={{ bgcolor: 'rgba(0, 79, 159, 0.1)' }}>
               <CardContent>
                 <Typography color="secondary" gutterBottom>Target Market</Typography>
@@ -248,7 +248,7 @@ const MomoDashboard: React.FC = () => {
               </CardContent>
             </Card>
           </Grid>
-          <Grid item xs={12} sm={4}>
+          <Grid xs={12} sm={4}>
             <Card sx={{ bgcolor: 'rgba(255, 204, 0, 0.1)' }}>
               <CardContent>
                 <Typography color="primary" gutterBottom>Auth Strategy</Typography>
@@ -257,7 +257,7 @@ const MomoDashboard: React.FC = () => {
               </CardContent>
             </Card>
           </Grid>
-          <Grid item xs={12} sm={4}>
+          <Grid xs={12} sm={4}>
             <Card sx={{ bgcolor: 'rgba(76, 175, 80, 0.1)' }}>
               <CardContent>
                 <Typography sx={{ color: '#4caf50' }} gutterBottom>Resilience</Typography>
