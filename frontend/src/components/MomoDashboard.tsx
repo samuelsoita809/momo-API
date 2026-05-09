@@ -236,38 +236,6 @@ const MomoDashboard: React.FC = () => {
         </Grid>
       </Grid>
 
-      {/* Market Readiness Stats */}
-      <Box sx={{ mt: 6 }}>
-        <Grid container spacing={3}>
-          <Grid xs={12} sm={4}>
-            <Card sx={{ bgcolor: 'rgba(0, 79, 159, 0.1)' }}>
-              <CardContent>
-                <Typography color="secondary" gutterBottom>Target Market</Typography>
-                <Typography variant="h5">Multi-Region (Africa)</Typography>
-                <Typography variant="body2" color="text.secondary">UG, GH, RW, ZM, CM</Typography>
-              </CardContent>
-            </Card>
-          </Grid>
-          <Grid xs={12} sm={4}>
-            <Card sx={{ bgcolor: 'rgba(255, 204, 0, 0.1)' }}>
-              <CardContent>
-                <Typography color="primary" gutterBottom>Auth Strategy</Typography>
-                <Typography variant="h5">Oauth 2.0 + API User</Typography>
-                <Typography variant="body2" color="text.secondary">Sandbox Provisioning Enabled</Typography>
-              </CardContent>
-            </Card>
-          </Grid>
-          <Grid xs={12} sm={4}>
-            <Card sx={{ bgcolor: 'rgba(76, 175, 80, 0.1)' }}>
-              <CardContent>
-                <Typography sx={{ color: '#4caf50' }} gutterBottom>Resilience</Typography>
-                <Typography variant="h5">Polling + Webhooks</Typography>
-                <Typography variant="body2" color="text.secondary">Hybrid Reconciliation Architecture</Typography>
-              </CardContent>
-            </Card>
-          </Grid>
-        </Grid>
-      </Box>
     </Container>
   );
 };
